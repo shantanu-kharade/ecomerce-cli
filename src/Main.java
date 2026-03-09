@@ -12,15 +12,6 @@ class Product {
     }
 }
 
-class Cart {
-    String name;
-    int quantity;
-
-    Cart(String name, int quantity) {
-        this.name = name;
-        this.quantity = quantity;
-    }
-}
 
 
 public class Main {
